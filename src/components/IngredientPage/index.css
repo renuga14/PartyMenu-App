@@ -1,0 +1,56 @@
+.ingredient-page {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.ingredient-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  font-size: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.dish-details {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.dish-info {
+  flex: 1;
+}
+
+.dish-info h3 {
+  margin: 0 0 10px;
+}
+
+.dish-description {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.ingredient-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.ingredient-list li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+
+
+.dish-image img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
